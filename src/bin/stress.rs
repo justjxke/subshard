@@ -1,5 +1,5 @@
 use anyhow::{Context, Result, anyhow};
-use shard0::{TOTAL_SUBSHARDS, parse_gateway_text, stream_key, target_subshard};
+use subshard::{TOTAL_SUBSHARDS, parse_gateway_text, stream_key, target_subshard};
 use std::env;
 use std::sync::Arc;
 use std::sync::atomic::{AtomicU64, Ordering};

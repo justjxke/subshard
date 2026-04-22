@@ -1,5 +1,5 @@
 use futures_util::StreamExt;
-use shard0::{
+use subshard::{
     append_events_batch, parse_gateway_text, stream_key, target_subshard, TOTAL_SHARDS,
     TOTAL_SUBSHARDS,
 };
